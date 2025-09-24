@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", serif;
+}
+
+/*--------------------------------Login----------------------------------- */
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+    color: black;
+}
+
+.container{
+    margin: 0 15px;
+}
+
+.formbox{
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10 rgba(0, 0, 0, 0.1);
+}
+
+h2{
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input, select{
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    border-radius: 6px;
+    border: 1px solid #1e2949;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background: #1e2949;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: 0.1;
+    border-radius: 10px;
+}
+
+button:hover{
+    background: #0c1120;
+}
+
+p{
+    font-size: 14.5px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p a{
+    color: #7494ec;
+    text-decoration: none;
+}
+
+p a:hover{
+    text-decoration: underline;
+}
+
+
+/*--------------------------------Register----------------------------------- */
+/* Radio button */
+
+.regBox{
+    width: 100%;
+    max-width: 800px;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10 rgba(0, 0, 0, 0.1);
+  
+}
+
+.name-email{
+    max-width: 600px;
+}
+
+.pass-confirm{
+    max-width: 600px;
+    padding-right: 20px;
+}
+
+.divide{
+    display: flex;
+    justify-content: space-between;
+    gap: 2em;
+    border-bottom: 1px solid #333;
+    margin-bottom: 10px;
+    
+
+}
+
+.lbl{
+    display: flex;
+    font-size: 15px;
+}
+.radio-container{
+    margin-top: 0;
+    padding-left: 0;
+    margin-bottom: 10px;
+
+
+}
+
+input[type = "radio"]{
+    display: none;
+}
+
+label{
+    padding-bottom: 19px;
+}
+
+.radio-btn{
+    position: relative;
+    color: #1e2949;
+    cursor: pointer;
+    display: inline-flex;
+    gap: 0.5em;
+    border: 1px solid #1e2949;
+    padding: 5px 10px;
+    border-radius: 0.5em;
+    align-items: center;
+    font-size: 13px;
+
+}
+
+.radio-btn:before{
+    content:"";
+    height: 0.5em;
+    width: 0.5em;
+    border: 3px solid #1e2949;
+    border-radius: 50%;
+}
+
+input[type="radio"]:checked + .radio-btn:before{
+    height: 0.5em;
+    width: 0.5em;
+    border: 0.3em solid white;
+    background-color: #1e2949;
+}
+
+input[type="radio"]:checked + .radio-btn{
+    background-color: #1e2949;
+    color: white;
+}
+
+
+
+.checkboxes{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+    border-bottom: 1px solid;
+}
+
+.checklbl {
+    display: flex; 
+    gap: 8px;              
+    margin: 0;           
+}
+
+
+input[type="checkbox"] {
+    transform: scale(1.3);
+    cursor: pointer;
+}
+
+
+.container-gender-country{
+    display: flex;
+    gap: 12em;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+select{
+    padding: 2px;
+    margin: 0;
+}
+
+.paddingleft{
+    padding-left: 20px;
+}
+
+.btn-reg{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    
+}
+.btn-reg1{
+    width: 300px;
+}
+
+.welcomelbl{
+    font-size: 30px;
+}
+
+
